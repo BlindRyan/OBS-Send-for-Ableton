@@ -1,0 +1,11 @@
+LIBRARY obs.dll
+EXPORTS
+  obs_register_source_s
+  obs_source_output_audio
+  obs_data_get_int
+  obs_data_set_default_int
+  obs_properties_create
+  obs_properties_add_int
+  obs_property_set_long_description
+  os_gettime_ns
+  blog

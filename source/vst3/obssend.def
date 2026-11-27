@@ -1,0 +1,5 @@
+LIBRARY "OBS Send.vst3"
+EXPORTS
+  GetPluginFactory
+  InitDll
+  ExitDll
